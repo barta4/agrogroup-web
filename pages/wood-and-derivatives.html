@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wood and Derivatives | Agro Group</title>
+  <link rel="icon" href="../assets/images/Logo.png" type="image/png">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f5f6f5;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: rgb(17, 87, 64);
+      color: #fff;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    header a { color: #fff; text-decoration: none; font-weight: 500; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; }
+    .brand img { height: 42px; width: auto; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+    main {
+      flex: 1;
+      max-width: 960px;
+      width: 100%;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .card img {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-content {
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+    h1 { margin: 0; color: rgb(17, 87, 64); font-size: 32px; }
+    p { margin: 0; line-height: 1.65; color: #444; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn-back { background: rgb(17, 87, 64); color: #fff; }
+    .btn-wa { background: #25D366; color: #fff; }
+    footer {
+      background: rgb(17, 87, 64);
+      color: #fff;
+      text-align: center;
+      padding: 18px 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 720px) {
+      .card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../index.html">
+      <img src="../assets/images/Logo.png" alt="Agro Group">
+      <span>Agro Group</span>
+    </a>
+    <nav>
+      <a href="../index.html">HOME</a>
+      <a href="../index.html#comp-lq1d72ok">COMMODITIES</a>
+      <a href="../index.html#comp-lq3zvyu5">OUR SERVICES</a>
+      <a href="../index.html#comp-lq3zvh3q">ABOUT US</a>
+      <a href="../index.html#comp-lq3zwkvk">CONTACT US</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <img src="../assets/images/Image_by_Aleksandar_Radovanovic.jpg" alt="Wood and Derivatives">
+      <div class="card-content">
+        <h1>Wood and Derivatives</h1>
+        <p>Roundwood, sawn timber, pulpwood, and forestry derivatives sourced from sustainably managed plantations for construction and industrial applications.</p>
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/59893941333?text=Hello%20Agro%20Group%2C%20I%20would%20like%20information%20about%20Wood%20and%20Derivatives." target="_blank" rel="noopener noreferrer">WhatsApp Inquiry</a>
+          <a class="btn btn-back" href="../index.html#comp-lq1d72ok">&larr; Back to Commodities</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Agro Group. All rights reserved.
+  </footer>
+</body>
+</html>
